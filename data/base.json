@@ -33,7 +33,9 @@
         "55818ae44bdc2dde698b456c",
         "55818aeb4bdc2ddc698b456a",
         "55818acf4bdc2dde698b456b",
-        "55818ad54bdc2ddc698b4569"
+        "55818ad54bdc2ddc698b4569",
+        "5448eb774bdc2d0a728b4567",
+        "5448ecbe4bdc2d60728b4568"
     ],
     "id_list": []
   },
@@ -50,13 +52,43 @@
   "location": "Motuca",
   "loyaltyLevels": [
     {
-      "buy_price_coef": 48,
+      "buy_price_coef": 54,
       "exchange_price_coef": 0,
       "heal_price_coef": 0,
       "insurance_price_coef": "16",
       "minLevel": 1,
       "minSalesSum": 0,
       "minStanding": 0,
+      "repair_price_coef": 80
+    },
+    {
+      "buy_price_coef": 54,
+      "exchange_price_coef": 0,
+      "heal_price_coef": 0,
+      "insurance_price_coef": "16",
+      "minLevel": 15,
+      "minSalesSum": 750000,
+      "minStanding": 0.2,
+      "repair_price_coef": 80
+    },
+    {
+      "buy_price_coef": 54,
+      "exchange_price_coef": 0,
+      "heal_price_coef": 0,
+      "insurance_price_coef": "16",
+      "minLevel": 28,
+      "minSalesSum": 1800000,
+      "minStanding": 0.45,
+      "repair_price_coef": 80
+    },
+    {
+      "buy_price_coef": 54,
+      "exchange_price_coef": 0,
+      "heal_price_coef": 0,
+      "insurance_price_coef": "16",
+      "minLevel": 40,
+      "minSalesSum": 3500000,
+      "minStanding": 0.75,
       "repair_price_coef": 80
     }
   ],

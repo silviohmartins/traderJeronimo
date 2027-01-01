@@ -1,0 +1,51 @@
+{
+  "RemoveHideoutFirRequirement": true,
+  "EnableQuests": true,
+  "TraderBuyPriceCoef": 54,
+  "HideoutItems": {
+    "Enabled": true,
+    "UseDynamicLoyaltyLevels": true,
+    "DefaultLoyaltyLevel": 1,
+    "PriceMultiplier": 1.0,
+    "LoyaltyPriceThresholds": [15000, 45000, 120000],
+    "PriceMultipliersByLoyalty": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 1.15,
+      "4": 1.25
+    },
+    "BuyLimitsByLoyalty": {
+      "1": 15,
+      "2": 10,
+      "3": 5,
+      "4": 2
+    },
+    "BuyLimit": 0,
+    "ExcludedItemIds": []
+  },
+  "AmmoBoxes": {
+    "Enabled": true,
+    "UseDynamicLoyaltyLevels": true,
+    "DefaultLoyaltyLevel": 1,
+    "TopPerCaliber": 2,
+    "PreferLargestBox": true,
+    "PriceMultiplier": 1.0,
+    "LoyaltyPenetrationThresholds": [30, 40, 53],
+    "PriceMultipliersByLoyalty": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 1.15,
+      "4": 1.25
+    },
+    "BuyLimitsByLoyalty": {
+      "1": 6,
+      "2": 4,
+      "3": 3,
+      "4": 2
+    },
+    "BuyLimit": 4,
+    "ExcludedCalibers": [],
+    "ExcludedAmmoBoxIds": [],
+    "ExtraAmmoBoxIds": []
+  }
+}
